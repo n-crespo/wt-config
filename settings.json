@@ -404,14 +404,14 @@
       "font": {
         "axes": {},
         "builtinGlyphs": true,
-        "cellHeight": "1.65",
+        "cellHeight": "1.55",
         "cellWidth": "0.54",
         "colorGlyphs": true,
         "face": "JetBrainsMono Nerd Font",
         "features": {
           "calt": 0
         },
-        "size": 9,
+        "size": 10,
         "weight": "normal"
       },
       "intenseTextStyle": "bold",
