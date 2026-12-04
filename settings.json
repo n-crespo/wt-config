@@ -1,7 +1,6 @@
 {
   "$help": "https://aka.ms/terminal-documentation",
   "$schema": "https://aka.ms/terminal-profiles-schema",
-  "alwaysShowNotificationIcon": false,
   "alwaysShowTabs": false,
   "centerOnLaunch": false,
   "compatibility.allowHeadless": true,
@@ -83,10 +82,6 @@
     {
       "id": "Terminal.MoveFocusDown",
       "keys": "ctrl+alt+j"
-    },
-    {
-      "id": "User.copy.ctrlC",
-      "keys": "ctrl+c"
     },
     {
       "id": "Terminal.OpenNewTabDropdown",
