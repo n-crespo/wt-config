@@ -16,9 +16,9 @@
   "experimental.detectURLs": true,
   "firstWindowPreference": "defaultProfile",
   "focusFollowMouse": false,
-  "initialCols": 120,
+  "initialCols": 170,
   "initialPosition": ",",
-  "initialRows": 30,
+  "initialRows": 41,
   "keybindings": [
     {
       "id": "Terminal.OpenTabColorPicker",
@@ -144,15 +144,15 @@
       "font": {
         "axes": {},
         "builtinGlyphs": true,
-        "cellHeight": "1.7",
-        "cellWidth": "0.53",
+        "cellHeight": "1.55",
+        "cellWidth": "0.54",
         "colorGlyphs": true,
         "face": "JetBrainsMono Nerd Font",
         "features": {
           "calt": 0
         },
-        "size": 8.4,
-        "weight": "medium"
+        "size": 10,
+        "weight": "normal"
       },
       "intenseTextStyle": "bold",
       "opacity": 100,
@@ -200,7 +200,7 @@
   },
   "schemes": [
     {
-      "background": "#0F0F0F",
+      "background": "#0C0C0C",
       "black": "#1D1D1D",
       "blue": "#88A3BC",
       "brightBlack": "#898989",
@@ -213,13 +213,13 @@
       "brightYellow": "#FF9E3B",
       "cursorColor": "#FFFFFF",
       "cyan": "#8992A7",
-      "foreground": "#C5C9C5",
+      "foreground": "#FAFAFA",
       "green": "#8A9A7B",
       "name": "Macro",
       "purple": "#A292A3",
       "red": "#C4746E",
       "selectionBackground": "#2E2E2E",
-      "white": "#D6D6D6",
+      "white": "#FAFAFA",
       "yellow": "#C8AE81"
     }
   ],
