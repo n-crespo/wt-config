@@ -1,25 +1,6 @@
 {
   "$help": "https://aka.ms/terminal-documentation",
   "$schema": "https://aka.ms/terminal-profiles-schema",
-  "actions": [
-    {
-      "command": "openTabRenamer",
-      "id": "Terminal.RenameTab"
-    },
-    {
-      "command": "paste",
-      "id": "Terminal.PasteFromClipboard"
-    },
-    {
-      "command": {
-        "action": "splitPane",
-        "split": "auto",
-        "splitMode": "duplicate"
-      },
-      "id": "User.autoSplitPane",
-      "name": "Split Pane (auto)"
-    }
-  ],
   "alwaysShowNotificationIcon": false,
   "alwaysShowTabs": false,
   "centerOnLaunch": false,
@@ -48,7 +29,7 @@
       "keys": "alt+shift+plus"
     },
     {
-      "id": "Terminal.RenameTab",
+      "id": "Terminal.OpenTabRenamer",
       "keys": "ctrl+shift+r"
     },
     {
@@ -92,7 +73,7 @@
       "keys": "ctrl+alt+k"
     },
     {
-      "id": "User.autoSplitPane",
+      "id": "Terminal.DuplicatePaneAuto",
       "keys": "ctrl+alt+\\"
     },
     {
