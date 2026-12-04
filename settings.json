@@ -171,7 +171,6 @@
         "hidden": false,
         "icon": null,
         "name": "Windows Powershell",
-        "source": "Windows.Terminal.PowershellCore",
         "startingDirectory": "~"
       },
       {
