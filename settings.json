@@ -166,26 +166,6 @@
         "startingDirectory": "~"
       },
       {
-        "commandline": "ssh vm",
-        "guid": "{cfc755e2-17d0-49fe-8b62-baa8745220e9}",
-        "hidden": false,
-        "icon": "⚙️",
-        "name": "CS 111 VM",
-        "pathTranslationStyle": "wsl",
-        "suppressApplicationTitle": false,
-        "tabTitle": null
-      },
-      {
-        "commandline": "ssh ncrespo@cs35l.seas.ucla.edu",
-        "guid": "{b4b5daf0-a996-42d6-9d14-d3deded53108}",
-        "hidden": true,
-        "icon": "⚙️",
-        "name": "SEASNet Server",
-        "pathTranslationStyle": "wsl",
-        "suppressApplicationTitle": false,
-        "tabTitle": null
-      },
-      {
         "commandline": "wsl.exe",
         "experimental.retroTerminalEffect": false,
         "guid": "{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}",
