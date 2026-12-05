@@ -138,7 +138,7 @@
         "cellHeight": "1.55",
         "cellWidth": "0.54",
         "colorGlyphs": true,
-        "face": "JetBrainsMono Nerd Font",
+        "face": "JetBrainsMono Nerd Font, Segoe Fluent Icons",
         "features": {
           "calt": 0
         },
