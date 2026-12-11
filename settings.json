@@ -16,6 +16,10 @@
   "initialRows": 41,
   "keybindings": [
     {
+      "id": "unbound",
+      "keys": "ctrl+shift+k"
+    },
+    {
       "id": "Terminal.OpenTabColorPicker",
       "keys": "ctrl+alt+c"
     },
