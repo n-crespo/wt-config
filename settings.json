@@ -167,7 +167,7 @@
         "icon": "C:/Users/nicol/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/win11.png",
         "name": "windows",
         "source": "Windows.Terminal.PowershellCore",
-        "startingDirectory": "~"
+        "startingDirectory": "D:/home/"
       },
       {
         "commandline": "wsl.exe",
